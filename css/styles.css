@@ -1,5 +1,4 @@
 
-```css
 /* CONFIGURACIÓN GENERAL */
 * {
     margin: 0;
@@ -370,4 +369,44 @@ footer p {
     }
 
     section {
-        padding: 
+        padding: 45px 10px;
+    }
+
+    .inicio {
+        padding: 45px 25px;
+        min-height: 320px;
+    }
+
+    .contenido-inicio h2 {
+        font-size: 28px;
+    }
+
+    .nosotros .contenido-nosotros {
+        grid-template-columns: 1fr;
+    }
+
+    .imagen-nosotros {
+        height: 220px;
+    }
+
+    .contenedor-servicios {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta-servicio img {
+        height: 200px;
+    }
+
+    .contenedor-metodologia {
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor-contacto {
+        grid-template-columns: 1fr;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+}
+```
