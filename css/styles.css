@@ -164,7 +164,7 @@ img {
 ===================================== */
 
 .nosotros {
-    padding: 75px 8%;
+    padding: 85px 8%;
     background: #f7f9fb;
 }
 
@@ -196,8 +196,8 @@ img {
 
 .imagen-nosotros img {
     width: 100%;
-    max-width: 330px;
-    height: 220px;
+    max-width: 380px;
+    height: 250px;
     object-fit: cover;
     border-radius: 12px;
     box-shadow: 0 5px 18px rgba(0,0,0,0.10);
@@ -206,7 +206,7 @@ img {
 .tarjeta-nosotros {
     max-width: 1100px;
     margin: 30px auto 0;
-    padding: 22px 25px;
+    padding: 25px;
     background: #ffffff;
     border-left: 4px solid #087f8c;
     border-radius: 7px;
@@ -223,16 +223,16 @@ img {
 ===================================== */
 
 .servicios {
-    padding: 75px 8%;
+    padding: 85px 8%;
     background: #ffffff;
 }
 
 .contenedor-servicios {
-    max-width: 1000px;
+    max-width: 1100px;
     margin: auto;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px;
+    gap: 30px;
 }
 
 .tarjeta-servicio {
@@ -251,12 +251,12 @@ img {
 
 .tarjeta-servicio img {
     width: 100%;
-    height: 125px;
+    height: 165px;
     object-fit: cover;
 }
 
 .contenido-tarjeta {
-    padding: 20px 22px;
+    padding: 24px;
 }
 
 .icono-servicio {
@@ -280,7 +280,7 @@ img {
 ===================================== */
 
 .metodologia {
-    padding: 75px 8%;
+    padding: 85px 8%;
     background: #f7f9fb;
 }
 
@@ -330,7 +330,7 @@ img {
 ===================================== */
 
 .contacto {
-    padding: 75px 8%;
+    padding: 85px 8%;
     background: #ffffff;
 }
 
@@ -517,7 +517,7 @@ img {
 
     .imagen-nosotros img {
         max-width: 100%;
-        height: 190px;
+        height: 220px;
     }
 
     .contenedor-servicios {
@@ -526,7 +526,7 @@ img {
     }
 
     .tarjeta-servicio img {
-        height: 140px;
+        height: 175px;
     }
 
     .contenedor-metodologia {
@@ -547,4 +547,3 @@ img {
         justify-content: center;
     }
 }
-
